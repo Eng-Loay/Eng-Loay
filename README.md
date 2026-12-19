@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/loay-essam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:loayessam513@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://your-fav-eng-lms-two.vercel.app"><img src="https://img.shields.io/badge/Your_Fav_Engineer-111827?style=flat-square&logo=vercel&logoColor=white" alt="Your Fav Engineer website"/></a>
+  <a href="https://loayessam.vercel.app/"><img src="https://img.shields.io/badge/Your_Fav_Engineer-111827?style=flat-square&logo=vercel&logoColor=white" alt="Your Fav Engineer website"/></a>
 </p>
 
 ## About me
@@ -24,7 +24,7 @@ I build web platforms end to end, from database schema and REST APIs to the Reac
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[Your Fav Engineer](https://github.com/Eng-Loay/Your-Fav-Eng)** · [live](https://your-fav-eng-lms-two.vercel.app) | Learning platform with courses, exams, live quiz games, an AI tutor, certificates and payments | Next.js, TypeScript, Express, Prisma, PostgreSQL |
+| **[Your Fav Engineer](https://github.com/Eng-Loay/Your-Fav-Eng)** · [live](https://loayessam.vercel.app/) | Learning platform with courses, exams, live quiz games, an AI tutor, certificates and payments | Next.js, TypeScript, Express, Prisma, PostgreSQL |
 | **[Real-Time Chat](https://github.com/Eng-Loay/chat-app)** | Messaging with presence, typing indicators, read receipts and token rotation | NestJS, Next.js, MongoDB, Socket.IO, Docker |
 | **[Uni Shop](https://github.com/Eng-Loay/Uni-Shop)** · [live](https://unishop-ochre.vercel.app) | Campus store connecting students with local vendors, with recommendations and a chatbot | React, Express, MongoDB, Python |
 | **[Dar Al-Ulum API](https://github.com/Eng-Loay/DarAl3lom)** | Education management API for students, teachers, assistants and parents | Express, SQL Server, Socket.IO, Swagger |
