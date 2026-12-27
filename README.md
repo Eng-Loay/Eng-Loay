@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://loay-essam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF7A1F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/loay-essam/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:loayessam513@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://loayessam.vercel.app/"><img src="https://img.shields.io/badge/Your_Fav_Engineer-111827?style=flat-square&logo=vercel&logoColor=white" alt="Your Fav Engineer website"/></a>
