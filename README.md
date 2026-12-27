@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Web Developer</b> · MERN Stack & Java Spring Boot<br/>
-  Alexandria, Egypt
+  Alexandria and Cairo, Egypt
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
 I build web platforms end to end, from database schema and REST APIs to the React interface. I have 2+ years of experience, mostly on learning platforms, e-commerce, multi-tenant SaaS and real-time systems.
 
 - Currently a Frontend Developer at **Seasbroker**, working with React and TypeScript
+- I have a home in both Alexandria and Cairo, so I can work on-site in either city, hybrid or remote.
 - Cut average API response times by **40%** at WeMarka by optimizing MongoDB queries and aggregation pipelines
 - Built real-time features with Socket.io serving **1,500+ daily active users**
 - Taught software engineering to **260+ students**, with a 95% course completion rate
