@@ -15,7 +15,7 @@
 
 I build web platforms end to end, from database schema and REST APIs to the React interface. I have 2+ years of experience, mostly on learning platforms, e-commerce, multi-tenant SaaS and real-time systems.
 
-- Currently a freelance Frontend Developer on **Seasbroker**, working with React and TypeScript
+- Currently a Frontend Developer at **Seasbroker**, working with React and TypeScript
 - Cut average API response times by **40%** at WeMarka by optimizing MongoDB queries and aggregation pipelines
 - Built real-time features with Socket.io serving **1,500+ daily active users**
 - Taught software engineering to **260+ students**, with a 95% course completion rate
@@ -43,7 +43,7 @@ I build web platforms end to end, from database schema and REST APIs to the Reac
 
 | Role | Company | Period |
 |---|---|---|
-| Frontend Developer (Freelance) | Seasbroker | Aug 2026 – Present |
+| Frontend Developer | Seasbroker | Aug 2026 – Present |
 | Full Stack Engineer | Anmka | May 2026 – Aug 2026 |
 | Full Stack Engineer | Wemarka | Jan 2025 – Feb 2026 |
 | Full Stack Engineer | MaVoid | Sep 2024 – Dec 2025 |
