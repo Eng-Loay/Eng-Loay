@@ -15,7 +15,7 @@
 
 I build web platforms end to end, from database schema and REST APIs to the React interface. I have 2+ years of experience, mostly on learning platforms, e-commerce, multi-tenant SaaS and real-time systems.
 
-- Currently a Full-Stack Web Developer at **MaVoid**, working with Java Spring Boot and Node.js
+- Currently a freelance Frontend Developer on **Seasbroker**, working with React and TypeScript
 - Cut average API response times by **40%** at WeMarka by optimizing MongoDB queries and aggregation pipelines
 - Built real-time features with Socket.io serving **1,500+ daily active users**
 - Taught software engineering to **260+ students**, with a 95% course completion rate
@@ -43,14 +43,15 @@ I build web platforms end to end, from database schema and REST APIs to the Reac
 
 | Role | Company | Period |
 |---|---|---|
-| Full-Stack Web Developer | MaVoid | Sep 2024 – Present |
+| Frontend Developer (Freelance) | Seasbroker | Aug 2026 – Present |
 | Full Stack Engineer | Anmka | May 2026 – Aug 2026 |
-| Full-Stack Web Developer | WeMarka | Jun 2025 – Feb 2026 |
-| Software Engineer & Instructor | Jupiter Academy | Jun 2023 – Feb 2024 |
+| Full Stack Engineer | Wemarka | Jan 2025 – Feb 2026 |
+| Full Stack Engineer | MaVoid | Sep 2024 – Dec 2025 |
+| Frontend Developer | Jupiter Academy | Jun 2022 – Jan 2023 |
 
 ## Education and community
 
-- **Bachelor's Degree in Software Industry & Multimedia**, Alexandria University, 2021–2025. GPA 3.40 / 4.00
+- **Bachelor's Degree in Computer Software and Media Applications**, Alexandria University, 2021–2025. GPA 3.40 / 4.00
 - **Flutter Mobile Development**, Information Technology Institute (ITI), 2024
 - **Java Spring Boot Microservices**, advanced hands-on training
 - **Semicolon Technical Community**, Deputy Head of Technical Team & Java Instructor, 2021–2024
