@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Web Developer</b> · MERN Stack & Java Spring Boot<br/>
-  Cairo, Egypt
+  Alexandria, Egypt
 </p>
 
 <p align="center">
